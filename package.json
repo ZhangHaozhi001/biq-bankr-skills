@@ -1,0 +1,24 @@
+{
+  "name": "biq-bankr-skills",
+  "version": "1.0.0",
+  "description": "Bankr skill pack: three single-purpose skills that buy Blockchain IQ market data via x402 (Solana USDC).",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "brief": "node skills/biq-market-brief/scripts/brief.mjs",
+    "calendar": "node skills/biq-event-calendar/scripts/calendar.mjs",
+    "network": "node skills/biq-chain-activity/scripts/network.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@solana/kit": "^8.6.0",
+    "@x402/core": "^2.32.0",
+    "@x402/fetch": "^2.32.0",
+    "@x402/svm": "^2.32.0"
+  },
+  "optionalDependencies": {
+    "undici": "^7.16.0"
+  }
+}
